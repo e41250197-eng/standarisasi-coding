@@ -2,22 +2,33 @@
 
 ## Deskripsi
 
-Project latihan penerapan standar pengujian unit test (struktur AAA, FIRST) dan continuous integration (GitHub Actions CI) pada modul Shopping Cart dan User.
+Project latihan penerapan standar pengujian unit test (struktur AAA, prinsip FIRST) dan continuous integration (GitHub Actions CI) pada modul `User` dan `ShoppingCart`.
 
 ## Teknologi
 
-- Node.js v20
-- Jest (Testing)
-- ESLint (Linting)
-- Prettier (Formatting)
-- GitHub Actions (CI)
+- Node.js v22
+- Jest 29.7 (Unit Testing & Coverage)
+- ESLint 8.57 (Linting)
+- Prettier 3 (Code Formatting)
+- GitHub Actions (CI Pipeline)
 
-## Cara Menjalankan
+## Struktur Proyek
 
-```bash
-npm install
-npm test
-npm run test:coverage
-npm run lint
-npm run format:check
+```text
+standarisasi-coding/
+├── .github/workflows/
+│   └── ci.yml
+├── src/
+│   ├── ShoppingCart.js
+│   └── User.js
+├── tests/
+│   ├── ShoppingCart.test.js
+│   └── User.test.js
+├── .eslintrc.json
+├── .gitignore
+├── .prettierrc
+├── ANALISIS.md
+├── jest.config.js
+├── package.json
+└── README.md
 ```
