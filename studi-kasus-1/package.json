@@ -1,0 +1,7 @@
+{
+  "name": "studi-kasus-1-dependency-hell",
+  "private": true,
+  "workspaces": [
+    "services/*"
+  ]
+}

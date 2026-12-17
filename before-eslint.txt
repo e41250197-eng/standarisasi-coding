@@ -1,0 +1,26 @@
+
+C:\Users\DELLA\standarisasi-coding\src\ShoppingCart.js
+   1:1   warning  Missing JSDoc comment                                                require-jsdoc
+   2:14  warning  Missing JSDoc comment                                                require-jsdoc
+   6:10  warning  Missing JSDoc comment                                                require-jsdoc
+   6:10  warning  Method 'addItem' has a complexity of 8. Maximum allowed is 4         complexity
+  13:39  warning  Identifier name 'i' is too short (< 2)                               id-length
+  21:13  warning  Missing JSDoc comment                                                require-jsdoc
+  22:41  warning  Identifier name 'i' is too short (< 2)                               id-length
+  29:20  warning  Missing JSDoc comment                                                require-jsdoc
+  36:17  warning  Missing JSDoc comment                                                require-jsdoc
+  36:17  warning  Method 'calculateTotal' has a complexity of 5. Maximum allowed is 4  complexity
+  48:15  warning  Missing JSDoc comment                                                require-jsdoc
+  52:8   warning  Missing JSDoc comment                                                require-jsdoc
+
+C:\Users\DELLA\standarisasi-coding\src\User.js
+   1:1   warning  Missing JSDoc comment                                    require-jsdoc
+   2:14  warning  Missing JSDoc comment                                    require-jsdoc
+   2:14  warning  Constructor has a complexity of 7. Maximum allowed is 4  complexity
+   9:26  warning  No magic number: 150                                     no-magic-numbers
+  17:10  warning  Missing JSDoc comment                                    require-jsdoc
+  21:11  warning  Missing JSDoc comment                                    require-jsdoc
+  25:9   warning  Missing JSDoc comment                                    require-jsdoc
+
+✖ 19 problems (0 errors, 19 warnings)
+
